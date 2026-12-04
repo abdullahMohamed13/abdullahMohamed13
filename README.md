@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-  <img src="./assets/workspace.gif" alt="Workspace GIF" width="65%">
+  <img src="./assets/workspace.gif" alt="Workspace GIF" width="45%">
 </div>
 
 ## Who am I?
