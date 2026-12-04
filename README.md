@@ -1,44 +1,60 @@
-<table>
-  <tr>
-    <td width="55%" valign="middle">
-      <h1>Hallo!</h1>
-      <p>I'm a Frontend Developer and I'm learning Neovim :)</p>
-    </td>
-    <td width="45%">
-      <img src="./assets/workspace.gif" width="100%" alt="Workspace GIF">
-    </td>
-  </tr>
-</table>
+<div>
+  <h1>Hallo 🦥</h1>
+  <p>I'm a Frontend Engineer and a Neovim learner :)</p>
+</div>
+
+<img src="./assets/workspace.gif" width="100%" alt="Workspace GIF">
 
 ## Who am I?
-A Computer Science Grad. I started programming in 2022 with C++, learning the fundamentals through simple console applications, learning how software works from the ground up. Over time as I explored different areas of software development, I found myself drawn to frontend development where I could combine technical problem-solving with thoughtful user experiences. Today, that's where I spend most of my time.
+I love building things that go beyond the interface. Frontend development for me isn't just about turning designs into components, it's about understanding the product and figuring out how everything should fit together.
 
-I'm interested in products that people actually use. Most of my experience comes from building products rather than isolated features.
-I enjoy taking ideas from requirements to implementation, collaborating with designers and backend developers, and refining the details until the experience feels right.
+I like getting involved in the decisions behind a product (I call it the 3 hows):
+- how users should interact with the product
+- how different parts of the system connect
+- how to structure things so they remain maintainable as they grow
+
+Most of my work revolves around React and Next.js, but I also enjoy exploring product design, system architecture, and everything that happens behind the scenes.
+
+Outside of coding, I mentor frontend developers, contribute to open source, and spend an unreasonable amount of time customizing my Linux environment 🐧, boxing 🥊, and playing chess ♟️.
 
 For me, It's understanding how people use a product and writing code that's easy for the next developer to understand.
 
-## Experience & Communities
+## Currently Exploring
 
-<div align="center">
+- Backend development
+- Automated testing using Jest
+
+## A Little More About Me
+
+1. 🎓 Computer Science Graduate.
+2. 🌍 Experienced in remote development and distributed team collaboration.
+3. 👨‍🏫 Mentored 60+ frontend developers.
+
+## Experience & Communities
+I've worked with and participated in several organizations and development programs.
+<div>
   <a href="https://ieeesha.org">
     <img src="experiences/ieee.webp" height="70" alt="IEEE"/>
-  </a>
-
-  <a href="https://developers.google.com/program">
-    <img src="experiences/google-developer.webp" height="70" alt="Google Developers Program"/>
   </a>
 
   <a href="https://www.gizasystems.com">
     <img src="experiences/giza-systems.webp" height="70" alt="Giza Systems (Pulse Solutions)"/>
   </a>
+  
+  <a href="https://developers.google.com/program">
+    <img src="experiences/google-developer.webp" height="70" alt="Google Developers Program"/>
+  </a>
 
-  <a href="https://huma-volve.com">
-    <img src="experiences/huma-volve.webp" height="70" alt="Huma Volve"/>
+  <a href="https://itida.gov.eg/English/Pages/default.aspx">
+    <img src="experiences/itida.jpg" height="70" alt="ITIDA"/>
   </a>
   
   <a href="https://eyouthlearning.com/en">
     <img src="experiences/eyouth.webp" height="70" alt="McKinsey.org"/>
+  </a>
+  
+  <a href="https://huma-volve.com">
+    <img src="experiences/huma-volve.webp" height="70" alt="Huma Volve"/>
   </a>
   
   <a href="https://www.afaaqware.com">
