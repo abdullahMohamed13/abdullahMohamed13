@@ -3,7 +3,9 @@
   <p>I'm a Frontend Engineer and a Neovim learner :)</p>
 </div>
 
-<img src="./assets/workspace.gif" width="100%" alt="Workspace GIF">
+<div align="center">
+  <img src="./assets/workspace.gif" alt="Workspace GIF" width="65%">
+</div>
 
 ## Who am I?
 I love building things that go beyond the interface. Frontend development for me isn't just about turning designs into components, it's about understanding the product and figuring out how everything should fit together.
@@ -46,7 +48,7 @@ I've worked with and participated in several organizations and development progr
   </a>
 
   <a href="https://itida.gov.eg/English/Pages/default.aspx">
-    <img src="experiences/itida.jpg" height="70" alt="ITIDA"/>
+    <img src="experiences/itida.webp" height="70" alt="ITIDA"/>
   </a>
   
   <a href="https://eyouthlearning.com/en">
