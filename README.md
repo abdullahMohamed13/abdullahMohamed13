@@ -1,11 +1,7 @@
-<div align="center">
-  <h1>Hallo 🦥</h1>
-  <p>I'm a Frontend Engineer and a Neovim learner :)</p>
-</div>
+<h1>Hallo 🦥</h1>
+<p>I'm a Frontend Engineer and a Neovim learner :)</p>
 
-<div align="center">
   <img src="./assets/workspace.gif" alt="Workspace GIF" width="45%">
-</div>
 
 ## Who am I?
 I love building things that go beyond the interface.
@@ -57,9 +53,9 @@ I've worked with and participated in several organizations and development progr
     <img src="experiences/afaaq-ware.webp" height="70" alt="AfaaqWare"/>
   </a>
 </div>
-
+<br />
 <div align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="45%" />
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 </div>
 
 ## A Little More About Me
