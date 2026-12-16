@@ -1,4 +1,4 @@
-<div>
+<div align="center">
   <h1>Hallo 🦥</h1>
   <p>I'm a Frontend Engineer and a Neovim learner :)</p>
 </div>
@@ -8,29 +8,23 @@
 </div>
 
 ## Who am I?
-I love building things that go beyond the interface. Frontend development for me isn't just about turning designs into components, it's about understanding the product and figuring out how everything should fit together.
+I love building things that go beyond the interface.
+For me it's about understanding the product and figuring out how everything should fit together.
 
 I like getting involved in the decisions behind a product (I call it the 3 hows):
 - how users should interact with the product
 - how different parts of the system connect
 - how to structure things so they remain maintainable as they grow
 
-Most of my work revolves around React and Next.js, but I also enjoy exploring product design, system architecture, and everything that happens behind the scenes.
+Most of my work revolves around ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) and
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white), but I also enjoy exploring product design, system architecture, and everything that happens behind the scenes.
 
-Outside of coding, I mentor frontend developers, contribute to open source, and spend an unreasonable amount of time customizing my Linux environment 🐧, boxing 🥊, and playing chess ♟️.
-
-For me, It's understanding how people use a product and writing code that's easy for the next developer to understand.
+Outside of coding, I mentor frontend developers, contribute to open source, and spend an unreasonable amount of time customizing my Linux environment 🐧.
 
 ## Currently Exploring
 
 - Backend development
 - Automated testing using Jest
-
-## A Little More About Me
-
-1. 🎓 Computer Science Graduate.
-2. 🌍 Experienced in remote development and distributed team collaboration.
-3. 👨‍🏫 Mentored 60+ frontend developers.
 
 ## Experience & Communities
 I've worked with and participated in several organizations and development programs.
@@ -63,6 +57,18 @@ I've worked with and participated in several organizations and development progr
     <img src="experiences/afaaq-ware.webp" height="70" alt="AfaaqWare"/>
   </a>
 </div>
+
+<div align="center">
+  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="45%" />
+</div>
+
+## A Little More About Me
+
+1. 🎓 Computer Science Grad
+2. 🌍 Experienced in remote development and distributed team collaboration
+3. 👨‍🏫 Mentored 60+ frontend developers
+4. ♟️ Chess Player 
+5. 🥊 Kickboxer 
 
 ## Tech Stack
 
